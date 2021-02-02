@@ -13,3 +13,7 @@ Una vez tenemos el archivo descargado lo descomprimimos y lo pones en la carpeta
 
 ![](https://github.com/cescoxd/instalacion-moodle/blob/main/2.PNG)
 _____________________________________________________________________
+
+## Configuracion PhpMyAdmin
+
+Ponemos localhost en nuestro buscador despues de haber encendido el apache y el MySQL
