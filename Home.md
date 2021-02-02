@@ -9,4 +9,7 @@ Si estamos en linux nos descargaremos el archivo en .tgz
 ![](https://github.com/cescoxd/instalacion-moodle/blob/main/1.PNG)
 _____________________________________________________________________
 
-Una vez tenemos el archivo descargado lo descomprimimos y lo pones en la carpeta ht docs de xamp en mi caso en: 
+Una vez tenemos el archivo descargado lo descomprimimos y lo pones en la carpeta ht docs de xamp en mi caso en:D:\Xampp\htdocs 
+
+
+_____________________________________________________________________
