@@ -6,5 +6,5 @@ Si estamos en windows nos descargaremos el archivo en .zip
 
 Si estamos en linux nos descargaremos el archivo en .tgz
 
-
+![](https://github.com/cescoxd/instalacion-moodle/blob/main/1.PNG)
 _____________________________________________________________________
